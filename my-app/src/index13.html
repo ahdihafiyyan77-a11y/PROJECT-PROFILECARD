@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+  <style>
+    input:focus,
+    textarea:focus {
+      border-color: #002ead;
+    }
+
+    input:invalid,
+    select:invalid,
+    textarea:invalid {
+      border-color: red;
+    }
+
+    input:valid,
+    select:valid,
+    textarea:valid {
+      border-color: green;
+    }
+
+    button:hover {
+      background-color: #002ead;
+    }
+
+    .radio-group input[type="radio"]:checked {
+      border-color: #002ead;
+      background-color: #002ead;
+      box-shadow: 0 0 5px #002ead;
+    }
+
+    input[type="radio"]:checked+label {
+      color: #002ead;
+    }
+
+    input:first-of-type {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <form>
+      <label for="name">Name: </label>
+      <input type="text" id="name" name="name">
+      <label for="email"> email:</label>
+      <input type="email" id="email">
+      <select id="position" name="position">
+        <option></option>
+      </select>
+      <fieldset class="radio-group">
+        <input type="radio" id="full-time" name="availability" value="full-time">
+        <label for="full-time">Full-time</label>
+        <input type="radio" id="part-time" name="availability" value="part-time">
+        <label for="part-time">Part-time</label>
+        <textarea id="message"></textarea>
+      </fieldset>
+      <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
